@@ -1,0 +1,31 @@
+Readout — source-available portfolio excerpt
+=============================================
+
+Copyright (c) 2026 Abdullah S.
+
+This repository contains curated excerpts of source code from Readout,
+a working prototype of a research workflow tool for U.S.-listed
+clinical-stage biotech equities. It is published here solely as a
+portfolio sample for prospective employers and collaborators to review.
+
+PERMITTED:
+
+  * Reading the source code in this repository.
+  * Discussing the code, design, and ideas in the context of a hiring
+    process or an introductory conversation with the author.
+
+NOT PERMITTED without prior written permission from the copyright
+holder:
+
+  * Redistribution of the source code in any form, in whole or in part.
+  * Creation of derivative works.
+  * Commercial use of the source code or the design patterns it
+    embodies in a competing product.
+  * Use of the source code to train or fine-tune machine-learning
+    models.
+
+The source code is provided "AS IS", without warranty of any kind,
+express or implied. The author shall not be liable for any claim,
+damages, or other liability arising from the use of the code.
+
+For licensing inquiries beyond review, contact the author directly.
